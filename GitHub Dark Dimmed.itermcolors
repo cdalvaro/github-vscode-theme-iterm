@@ -7,13 +7,13 @@
 		<key>Alpha Component</key>
 		<real>1</real>
 		<key>Blue Component</key>
-		<real>0.40371245145797729</real>
+		<real>0.2548636794090271</real>
 		<key>Color Space</key>
 		<string>P3</string>
 		<key>Green Component</key>
-		<real>0.36359876394271851</real>
+		<real>0.21472358703613281</real>
 		<key>Red Component</key>
-		<real>0.33600819110870361</real>
+		<real>0.19031040370464325</real>
 	</dict>
 	<key>Ansi 1 Color</key>
 	<dict>
@@ -176,26 +176,26 @@
 		<key>Alpha Component</key>
 		<real>1</real>
 		<key>Blue Component</key>
-		<real>0.66516786813735962</real>
+		<real>0.98568099737167358</real>
 		<key>Color Space</key>
 		<string>P3</string>
 		<key>Green Component</key>
-		<real>0.6140781044960022</real>
+		<real>0.96392971277236938</real>
 		<key>Red Component</key>
-		<real>0.57418501377105713</real>
+		<real>0.94546276330947876</real>
 	</dict>
 	<key>Ansi 8 Color</key>
 	<dict>
 		<key>Alpha Component</key>
 		<real>1</real>
 		<key>Blue Component</key>
-		<real>0.47745931148529053</real>
+		<real>0.45895051956176758</real>
 		<key>Color Space</key>
 		<string>P3</string>
 		<key>Green Component</key>
-		<real>0.43002384901046753</real>
+		<real>0.42264986038208008</real>
 		<key>Red Component</key>
-		<real>0.39632141590118408</real>
+		<real>0.40114513039588928</real>
 	</dict>
 	<key>Ansi 9 Color</key>
 	<dict>
@@ -215,13 +215,13 @@
 		<key>Alpha Component</key>
 		<real>1</real>
 		<key>Blue Component</key>
-		<real>0.15434977412223816</real>
+		<real>0.13443295657634735</real>
 		<key>Color Space</key>
 		<string>P3</string>
 		<key>Green Component</key>
-		<real>0.12880626320838928</real>
+		<real>0.10517626255750656</real>
 		<key>Red Component</key>
-		<real>0.11352197080850601</real>
+		<real>0.086941756308078766</real>
 	</dict>
 	<key>Badge Color</key>
 	<dict>
@@ -358,13 +358,13 @@
 		<key>Alpha Component</key>
 		<real>1</real>
 		<key>Blue Component</key>
-		<real>0.15434977412223816</real>
+		<real>0.13443295657634735</real>
 		<key>Color Space</key>
 		<string>P3</string>
 		<key>Green Component</key>
-		<real>0.12880626320838928</real>
+		<real>0.10517626255750656</real>
 		<key>Red Component</key>
-		<real>0.11352197080850601</real>
+		<real>0.086941756308078766</real>
 	</dict>
 </dict>
 </plist>
