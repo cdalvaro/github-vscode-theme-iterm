@@ -56,8 +56,8 @@ You can also download these profiles for Apple Terminal app:
 - [GitHub Light.terminal](https://raw.githubusercontent.com/cdalvaro/github-vscode-theme-iterm/HEAD/terminal/legacy/GitHub%20Light.terminal)
 
 [vscode-github-theme-marketplace]: https://marketplace.visualstudio.com/items?itemName=GitHub.github-vscode-theme
-[vscode-github-theme-version]: https://img.shields.io/badge/GitHub%20Theme-v6.6.0-007ACC?style=flat-square&logo=visual-studio-code&logoColor=007ACC
-[github-vscode-theme-release]: https://github.com/primer/github-vscode-theme/releases/tag/v6.6.0
+[vscode-github-theme-version]: https://img.shields.io/badge/GitHub%20Theme-v6.6.1-007ACC?style=flat-square&logo=visual-studio-code&logoColor=007ACC
+[github-vscode-theme-release]: https://github.com/primer/github-vscode-theme/releases/tag/v6.6.1
 
 ## GitHub VSCode Theme for Ghostty Terminal
 
