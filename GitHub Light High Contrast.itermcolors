@@ -215,13 +215,13 @@
 		<key>Alpha Component</key>
 		<real>1</real>
 		<key>Blue Component</key>
-		<real>0.95945072174072266</real>
+		<real>0.99990439414978027</real>
 		<key>Color Space</key>
 		<string>P3</string>
 		<key>Green Component</key>
-		<real>0.94862502813339233</real>
+		<real>0.99999254941940308</real>
 		<key>Red Component</key>
-		<real>0.93941003084182739</real>
+		<real>1</real>
 	</dict>
 	<key>Badge Color</key>
 	<dict>
@@ -254,13 +254,13 @@
 		<key>Alpha Component</key>
 		<real>1</real>
 		<key>Blue Component</key>
-		<real>0.58431375026702881</real>
+		<real>0.033330906182527542</real>
 		<key>Color Space</key>
 		<string>P3</string>
 		<key>Green Component</key>
-		<real>0.23137255012989044</real>
+		<real>0.015295427292585373</real>
 		<key>Red Component</key>
-		<real>0.0078431377187371254</real>
+		<real>0.0060107004828751087</real>
 	</dict>
 	<key>Cursor Guide Color</key>
 	<dict>
@@ -280,13 +280,13 @@
 		<key>Alpha Component</key>
 		<real>1</real>
 		<key>Blue Component</key>
-		<real>1</real>
+		<real>0.99990439414978027</real>
 		<key>Color Space</key>
 		<string>P3</string>
 		<key>Green Component</key>
-		<real>1</real>
+		<real>0.99999254941940308</real>
 		<key>Red Component</key>
-		<real>0.99607843160629272</real>
+		<real>1</real>
 	</dict>
 	<key>Foreground Color</key>
 	<dict>
@@ -319,13 +319,13 @@
 		<key>Alpha Component</key>
 		<real>1</real>
 		<key>Blue Component</key>
-		<real>0.0</real>
+		<real>0.080762125551700592</real>
 		<key>Color Space</key>
 		<string>P3</string>
 		<key>Green Component</key>
-		<real>0.27058824896812439</real>
+		<real>0.27914178371429443</real>
 		<key>Red Component</key>
-		<real>0.45490196347236633</real>
+		<real>0.42915931344032288</real>
 	</dict>
 	<key>Selected Text Color</key>
 	<dict>
@@ -358,13 +358,13 @@
 		<key>Alpha Component</key>
 		<real>1</real>
 		<key>Blue Component</key>
-		<real>0.95945072174072266</real>
+		<real>0.99990439414978027</real>
 		<key>Color Space</key>
 		<string>P3</string>
 		<key>Green Component</key>
-		<real>0.94862502813339233</real>
+		<real>0.99999254941940308</real>
 		<key>Red Component</key>
-		<real>0.93941003084182739</real>
+		<real>1</real>
 	</dict>
 </dict>
 </plist>

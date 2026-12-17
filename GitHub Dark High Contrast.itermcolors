@@ -319,13 +319,13 @@
 		<key>Alpha Component</key>
 		<real>1</real>
 		<key>Blue Component</key>
-		<real>0</real>
+		<real>0.087617896497249603</real>
 		<key>Color Space</key>
 		<string>P3</string>
 		<key>Green Component</key>
-		<real>0.28627452254295349</real>
+		<real>0.29541382193565369</real>
 		<key>Red Component</key>
-		<real>0.48235294222831726</real>
+		<real>0.45503741502761841</real>
 	</dict>
 	<key>Selected Text Color</key>
 	<dict>
