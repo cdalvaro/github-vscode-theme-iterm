@@ -4,8 +4,7 @@
   "colors": {
     "editor.findMatchBackground": "#744500",
     "editor.selectionBackground": "#25292e",
-    "editorCursor.foreground": "#023b95",
-    "panel.background": "#eff2f5",
+    "panel.background": "#ffffff",
     "terminal.ansiBlack": "#010409",
     "terminal.ansiBlue": "#0349b4",
     "terminal.ansiBrightBlack": "#393f46",

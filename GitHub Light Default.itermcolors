@@ -215,13 +215,13 @@
 		<key>Alpha Component</key>
 		<real>1</real>
 		<key>Blue Component</key>
-		<real>0.97956210374832153</real>
+		<real>0.99990439414978027</real>
 		<key>Color Space</key>
 		<string>P3</string>
 		<key>Green Component</key>
-		<real>0.97228962182998657</real>
+		<real>0.99999254941940308</real>
 		<key>Red Component</key>
-		<real>0.96610492467880249</real>
+		<real>1</real>
 	</dict>
 	<key>Badge Color</key>
 	<dict>
@@ -254,13 +254,13 @@
 		<key>Alpha Component</key>
 		<real>1</real>
 		<key>Blue Component</key>
-		<real>0.85490196943283081</real>
+		<real>0.15496869385242462</real>
 		<key>Color Space</key>
 		<string>P3</string>
 		<key>Green Component</key>
-		<real>0.4117647111415863</real>
+		<real>0.13676130771636963</real>
 		<key>Red Component</key>
-		<real>0.035294119268655777</real>
+		<real>0.12450378388166428</real>
 	</dict>
 	<key>Cursor Guide Color</key>
 	<dict>
@@ -280,13 +280,13 @@
 		<key>Alpha Component</key>
 		<real>1</real>
 		<key>Blue Component</key>
-		<real>0.97647058963775635</real>
+		<real>0.99990439414978027</real>
 		<key>Color Space</key>
 		<string>P3</string>
 		<key>Green Component</key>
-		<real>0.9686274528503418</real>
+		<real>0.99999254941940308</real>
 		<key>Red Component</key>
-		<real>0.96470588445663452</real>
+		<real>1</real>
 	</dict>
 	<key>Foreground Color</key>
 	<dict>
@@ -319,13 +319,13 @@
 		<key>Alpha Component</key>
 		<real>1</real>
 		<key>Blue Component</key>
-		<real>0</real>
+		<real>0.1300758570432663</real>
 		<key>Color Space</key>
 		<string>P3</string>
 		<key>Green Component</key>
-		<real>0.40392157435417175</real>
+		<real>0.41258010268211365</real>
 		<key>Red Component</key>
-		<real>0.60392159223556519</real>
+		<real>0.5747758150100708</real>
 	</dict>
 	<key>Selected Text Color</key>
 	<dict>
@@ -345,13 +345,13 @@
 		<key>Alpha Component</key>
 		<real>1</real>
 		<key>Blue Component</key>
-		<real>0.98506206274032593</real>
+		<real>0.98768496513366699</real>
 		<key>Color Space</key>
 		<string>P3</string>
 		<key>Green Component</key>
-		<real>0.83450955152511597</real>
+		<real>0.87029087543487549</real>
 		<key>Red Component</key>
-		<real>0.71050447225570679</real>
+		<real>0.76097214221954346</real>
 	</dict>
 	<key>Tab Color</key>
 	<dict>

@@ -3,9 +3,8 @@
   "type": "dark",
   "colors": {
     "editor.findMatchBackground": "#9e6a03",
-    "editor.selectionBackground": "#264f78",
-    "editorCursor.foreground": "#4493f8",
-    "panel.background": "#010409",
+    "editor.selectionBackground": "#388bfd66",
+    "panel.background": "#0d1117",
     "terminal.ansiBlack": "#656c76",
     "terminal.ansiBlue": "#58a6ff",
     "terminal.ansiBrightBlack": "#9198a1",
@@ -23,7 +22,7 @@
     "terminal.ansiWhite": "#d1d7e0",
     "terminal.ansiYellow": "#d29922",
     "terminal.foreground": "#f0f6fc",
-    // "terminal.selectionBackground": "#264f78",
+    // "terminal.selectionBackground": "#388bfd66",
     // "terminalCursor.background": null,
     // "terminalCursor.foreground": null,
     "textLink.foreground": "#4493f8"
